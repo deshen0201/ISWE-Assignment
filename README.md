@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# JomMakan Restaurant Management System (RMS) 🍽️
 
-# Run and deploy your AI Studio app
+### 🚀 Overview
+A high-fidelity multi-terminal prototype designed to streamline restaurant operations. This project features integrated modules for Waiters, Kitchen Staff, POS terminals, and Admin oversight, ensuring seamless data flow across the F&B ecosystem.
 
-This contains everything you need to run your app locally.
+### 🏗️ Engineering Context
+The primary objective of this build was to validate **multi-user operational flows** in a fast-paced environment. By utilizing modern **AI-assisted orchestration** via Google AI Studio, I accelerated the development of complex terminal-specific routing and state management.
 
-View your app in AI Studio: https://ai.studio/apps/drive/16VzHyq6H7wzhOHyNyuv6eCdhpqS4RdAj
+### 🛠️ Tech Stack
+* **Frontend:** React + TypeScript (Vite)
+* **Architecture:** Component-based UI with conditional rendering for different staff roles.
+* **Deployment:** Automated CI/CD pipeline via Vercel.
 
-## Run Locally
+### 🔑 Demo Access (Staff PINs)
+To explore the specialized interfaces of the JomMakan ecosystem, use the following credentials:
+* **Admin Dashboard:** `9999` (Financial & System Controls)
+* **POS Screen:** `3333` (Transaction Management)
+* **KDS (Kitchen Display):** `2222` (Order Lifecycle Tracking)
+* **Waiter Dashboard:** `1111` (Table Management & Ordering)
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 📂 Project Highlights
+* **Role-Based Access Control (RBAC):** Secured specialized views using PIN-based authentication.
+* **Responsive Terminal Design:** Optimized layouts for various screen sizes (Tablet for Waiters, Large Display for KDS).
